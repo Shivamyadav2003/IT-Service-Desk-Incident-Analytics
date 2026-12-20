@@ -70,8 +70,23 @@ Key fields include Incident ID, Priority, Category, Support Level, Assigned Grou
 - The escalation rate is 23.50%.
 
 ## Dashboard Screenshots
+### 1. Excel Dashboard
+![Excel Dashboard](Screenshots/Excel_dashboard.png)
 
-Project screenshots are available in the `Screenshots` folder of this repository.
+### 2. Excel PivotTable Analysis
+![Excel PivotTable](Screenshots/Excel_pivot.png)
+
+### 3. Power BI Dashboard
+![Power BI Dashboard](Screenshots/PowerBI_Dashboard.png)
+
+### 4. SLA Compliance by Priority
+![SLA Analysis](Screenshots/POWERBI_DashboardPriority.png)
+
+### 5. Top 10 Agents by FCR
+![Top 10 Agents](Screenshots/PowerBi_Top10Agent.png)
+
+### 6. SQL Analysis
+![SQL Analysis](Screenshots/SQL_Query.png)
 
 ## Repository Structure
 
